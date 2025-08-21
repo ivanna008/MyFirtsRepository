@@ -14,8 +14,8 @@ git --version
 Posteriormente, es necesario configurar la identidad del usuario:
 
 ```powershell
-git config --global user.name "Nombre del usuario"
-git config --global user.email "correo@ejemplo.com"
+git config --global user.name "Ivanna Gisell Suarez Martinez"
+git config --global user.email "ivanna.suarez@upb.edu.co"
 ```
 
 ---
